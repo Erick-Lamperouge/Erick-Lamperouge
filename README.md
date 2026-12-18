@@ -1,59 +1,36 @@
-# Olá! Eu sou Erick 💻
- 
-### 🛠️ Foco em Código, Visão em Arquitetura
+<p align="center">
+  <a href="https://senhoritaminuto.com.br/"><img src="./perfil-senhorita-minuto.svg" width="100%" alt="Erick Lamperouge · Engenharia de software"></a>
+</p>
 
-Minha paixão é a **implementação hands-on**. Sou um Engenheiro de Software dedicado a transformar especificações complexas de Arquitetos de Soluções em código funcional, escalável e de alto desempenho.
+<p align="center">
+  <a href="https://senhoritaminuto.com.br/"><strong>Portfólio</strong></a>　·　
+  <a href="https://senhoritaminuto.com.br/util/">Minuto Útil</a>　·　
+  <a href="https://senhoritaminuto.com.br/projetos/blogs/">Rede de Blogs</a>
+</p>
 
-Aqui, você encontrará a prova da minha capacidade de ir além do conceito e entregar o produto final, garantindo que o código honre o design arquitetural.
- 
----
+Sou o **Erick**. Costumo começar um projeto com uma pergunta simples. Quanto vai custar a viagem? Qual embalagem vale mais a pena? Dá para converter um documento sem enviar o arquivo para um servidor?
 
-🚧 Aviso: Meu perfil está atualmente "em obras"! Estou reorganizando e adicionando novos projetos para refletir meu foco em código e arquitetura.
+Na **Senhorita Minuto**, reúno o que construo para responder a essas perguntas. Gosto de acompanhar o projeto inteiro, da primeira ideia ao teste no celular de quem vai usar.
 
-## 🚀 Projetos de Implementação e Desenvolvimento de Software
+## Para experimentar
 
-Abaixo estão exemplos do meu foco em construção de sistemas, segurança, algoritmos e Full Stack:
+| Projeto | O que você encontra |
+| --- | --- |
+| [**Minuto Útil**](https://senhoritaminuto.com.br/util/) | Cinco ferramentas gratuitas. Dá para [planejar uma viagem](https://senhoritaminuto.com.br/util/viagem/), [converter arquivos no próprio aparelho](https://senhoritaminuto.com.br/util/converter/) e [dividir a conta](https://senhoritaminuto.com.br/util/conta/) até o último centavo. |
+| [**Futebolando**](https://senhoritaminuto.com.br/futebolando/) | Guias sobre futebol em português e inglês, com fontes para quem quiser se aprofundar. |
+| [**Orif**](https://senhoritaminuto.com.br/orif/) | Um espaço para resenhas de filmes da Marvel e uma pergunta depois dos créditos. E se a história tivesse tomado outro rumo? |
+| [**FERNANDO**](https://senhoritaminuto.com.br/projetos/fernando/) | Simulador educacional de tomada de decisão em cenários de parada cardiorrespiratória. |
+| [**Jack-UP**](https://senhoritaminuto.com.br/projetos/jack-up/) | Jogo em inglês sobre fraturas. |
+| [**Projeto Scratch**](https://senhoritaminuto.com.br/projetos/scratch/) | Uma história interativa em que uma ameaça felina coloca a humanidade em risco. |
 
-### Algoritmos e Estruturas de Dados
-* **Prática de Estruturas de Dados e Algoritmos (AlgoExpert)**
-    * [Praticando DS & Algos em Python]((https://github.com/Erick-Lamperouge))
-* **Aplicação de Entrega de Pacotes (Demo de Algoritmos de Pathfinding)**
-    * [Package Delivery Application (Datastructures and Algorithms Demo)]((https://github.com/Erick-Lamperouge)) - *Python*
+## Por dentro do código
 
-### Sistemas Full Stack e Cloud
-* **Aplicação Web Full Stack (React, NodeJS, Azure e ML)**
-    * [Middleware de Análise de Imagem](https://github.com/Erick-Lamperouge) **(Potencialmente NSFW)***
+- [**Portal e ferramentas**](https://github.com/Erick-Lamperouge/senhoritaminuto) · Uso Astro, JavaScript e Python para montar as páginas e executar tarefas no navegador. O conversor, por exemplo, processa o arquivo no próprio dispositivo.
+- [**Estrutura dos blogs**](https://github.com/Erick-Lamperouge/estrutura-dos-blogs) · Separo as regras de publicação da identidade visual e dos textos de cada blog.
+- [**Acervo do Futebolando**](https://github.com/Erick-Lamperouge/futebolando) · Organizo as edições em dois idiomas e mantenho o histórico das mudanças nos guias.
 
-### Segurança, Malware e Automação (C# e PowerShell)
-* **Proof of Concept de Ransomware (Encryptor)**
-    * [Ransomware Proof of Concept (Encrypter)](https://github.com/Erick-Lamperouge) - *C# (.NET Desktop)*
-* **Proof of Concept de Ransomware (Decryptor)**
-    * [Ransomware Proof of Concept (Decrypter)](https://github.com/Erick-Lamperouge) - *C# (.NET Desktop)*
-* **Keylogger com Capacidade de Envio por Email**
-    * [Keylogger with Email Capability](https://github.com/Erick-Lamperouge) - *C# (.NET Desktop)*
-* **Análise de Log de Eventos do Windows (RDP para GeoData)**
-    * [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/Erick-Lamperouge) - *PowerShell*
-* **JWipe (Utilitário de Limpeza de Disco)**
-    * [JWipe (Disk Wiping Utility)](https://github.com/Erick-Lamperouge) - *PowerShell*
-* **FIM (Monitor de Integridade de Arquivos)**
-    * [FIM (File Integrity Monitor)](https://github.com/Erick-Lamperouge) - *PowerShell*
-* **Criação em Massa de Usuários no Active Directory**
-    * [Active Directory Bulk User Creation](https://github.com/Erick-Lamperouge) - *PowerShell*
+Uso **Playwright** e **GitHub Actions** para testar interações, conferir links e verificar as páginas após a publicação.
 
 ---
 
-## 📺 Conteúdo e Visão de Carreira
-
-Aqui estão alguns vídeos populares que demonstram meu entendimento sobre o mercado e a jornada profissional:
-
-* [How to get into Cybersecurity Starting From Zero](https://github.com/Erick-Lamperouge)
-* [A Day in the Life of a Cybersecurity Anayst](https://github.com/Erick-Lamperouge)
-* [How to Create a KeyLogger (C#)](https://github.com/Erick-Lamperouge)
-* [Ransomware Demonstration (C#)](https://github.com/Erick-Lamperouge)
-* [Is WGU Legit?](https://github.com/Erick-Lamperouge)
-
----
-
-## 🤳 Conecte-se comigo:
- 
-[Inclua aqui seus ícones/links para LinkedIn, Twitter/X, etc.]
+**Encontrou algo que pode melhorar?** [Conte o que aconteceu no portal](https://github.com/Erick-Lamperouge/senhoritaminuto/issues). Se puder, inclua a página, o que tentou fazer e o que apareceu na tela. Evite publicar dados pessoais ou arquivos privados.
